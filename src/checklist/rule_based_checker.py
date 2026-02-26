@@ -1,3 +1,4 @@
+
 def check_missing_items(summary, crime_type, checklists):
 
     if crime_type == "UNKNOWN":
